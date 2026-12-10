@@ -1,0 +1,4 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/detalles" android:title="Ver detalles"/>
+    <item android:id="@+id/copiar" android:title="Copiar información"/>
+</menu>

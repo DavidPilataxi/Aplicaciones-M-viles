@@ -1,0 +1,29 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <Toolbar android:id="@+id/toolbar_cita"
+        android:layout_width="match_parent" android:layout_height="?android:attr/actionBarSize"
+        android:background="#673AB7" android:theme="@android:style/ThemeOverlay.Material.Dark.ActionBar"
+        android:title="Agendar cita" android:titleTextColor="#FFFFFF"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <EditText android:id="@+id/nombre" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Nombre del paciente"
+            android:inputType="textPersonName"/>
+        <Button android:id="@+id/fecha" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Seleccionar fecha"/>
+        <Button android:id="@+id/guardar" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Guardar cita"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Cita actual (mantén presionado para ver el menú contextual)"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/cita" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center_vertical"
+                android:text="Sin cita registrada" android:textSize="16sp"/>
+            <ImageButton android:id="@+id/popup" android:layout_width="48dp" android:layout_height="48dp"
+                android:src="@drawable/ic_more" android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Menú de la cita"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

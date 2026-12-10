@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_salir" android:title="Salir" android:icon="@drawable/ic_exit" android:showAsAction="always"/>
+    <item android:id="@+id/menu_buscar" android:title="Buscar" android:icon="@drawable/ic_search"
+        android:showAsAction="always|collapseActionView" android:actionViewClass="android.widget.SearchView"/>
+    <item android:id="@+id/menu_agendar" android:title="Agendar cita" android:showAsAction="never"/>
+    <item android:id="@+id/menu_opciones" android:title="Opciones" android:showAsAction="never"/>
+</menu>
